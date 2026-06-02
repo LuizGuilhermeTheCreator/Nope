@@ -1,0 +1,127 @@
+body{
+    background: linear-gradient(to bottom, #000000, #111111);
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+}
+
+#jogo{
+    position: relative;
+    flex: 1;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#infos{
+    color: white;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 25px;
+    min-width: 250px;
+    user-select: none;
+    text-shadow: 0 0 10px white;
+}
+
+#tempo{
+    color: white;
+    font-size: 26px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    user-select: none;
+}
+
+#pontos{
+    user-select: none;
+}
+
+#botao{
+    position: absolute;
+
+    font-size: 60px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+
+    padding: 20px 40px;
+
+    background-color: white;
+    color: black;
+
+    border: none;
+    border-radius: 15px;
+
+    cursor: pointer;
+    user-select: none;
+
+    box-shadow: 0 0 20px white;
+
+    transition: transform 0.35s ease,
+                box-shadow 0.2s ease,
+                scale 0.2s ease;
+}
+
+#botao:hover{
+    box-shadow: 0 0 35px white;
+}
+
+#mensagem{
+    position: fixed;
+    inset: 0;
+
+    display: none;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    z-index: 999;
+}
+
+#msg{
+    background: rgba(255, 255, 255, 0.95);
+    color: black;
+
+    min-width: 350px;
+
+    text-align: center;
+
+    padding: 20px 40px;
+
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    border-radius: 15px;
+
+    user-select: none;
+
+    box-shadow: 0 0 20px white;
+}
+
+#restart{
+    display: none;
+
+    padding: 12px 24px;
+
+    background: white;
+    color: black;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+    user-select: none;
+
+    box-shadow: 0 0 15px white;
+
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+#restart:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 25px white;
+}
